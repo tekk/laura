@@ -27,7 +27,7 @@
             <TextBlock TextWrapping="Wrap" TextAlignment="Center" Foreground="#fe3" FontFamily="Consolas" Padding="4pt">LAURA automated HAM assistant</TextBlock>
             <TextBlock TextWrapping="Wrap" TextAlignment="Center">version 0.0.1 beta</TextBlock>
             <TextBlock TextWrapping="Wrap" TextAlignment="Center">Written by Tekk 
-                <Hyperlink NavigateUri="mailto:tekk.sk@gmail.com" RequestNavigate="Email_RequestNavigate">
+                <Hyperlink NavigateUri="https://www.om7tek.com/contact/" RequestNavigate="Email_RequestNavigate">
                     OM7AXT
                 </Hyperlink>
             </TextBlock>

@@ -5,7 +5,7 @@
  * Created:
  * 05. September 2016
  * 
- * Written by Peter Javorsky <tekk.sk@gmail.com>
+ * Written by OM7TEK (https://www.om7tek.com/contact/)
  *
  */
 
